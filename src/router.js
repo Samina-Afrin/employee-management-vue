@@ -1,6 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import AppLayout from './layouts/AppLayout.vue'
 import Dashboard from './views/Dashboard.vue'
+import MyProfile from './views/employee/MyProfile.vue'
+import EditMyProfile from './views/employee/EditMyProfile.vue'
 import Login from './views/auth/Login.vue'
 import { useAuthStore } from './stores/auth'
 
@@ -21,6 +23,16 @@ const router = createRouter({
           path: '',
           name: 'dashboard',
           component: Dashboard
+        },
+        {
+          path: 'my-profile',
+          name: 'my-profile',
+          component: MyProfile
+        },
+        {
+          path: 'my-profile/edit',
+          name: 'my-profile-edit',
+          component: EditMyProfile
         }
       ]
     }

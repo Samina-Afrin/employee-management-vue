@@ -20,6 +20,16 @@
               <span>Dashboard</span>
             </router-link>
           </li>
+          <li class="sidebar-menu-item">
+            <router-link
+              to="/my-profile"
+              class="sidebar-menu-link"
+              :class="{ active: isPathActive('/my-profile') }"
+            >
+              <i class="bi bi-person-vcard-fill"></i>
+              <span>My Profile</span>
+            </router-link>
+          </li>
         </ul>
       </div>
 
