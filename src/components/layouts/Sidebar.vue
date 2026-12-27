@@ -76,7 +76,7 @@
               class="sidebar-menu-link"
               :class="{ active: isPathActive('/attendance') }"
             >
-              <i class="bi bi-calendar-check-fill"></i>
+              <i class="bi bi-calendar-check"></i>
               <span>Attendance</span>
             </router-link>
           </li>
