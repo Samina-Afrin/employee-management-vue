@@ -2,7 +2,7 @@
   <section class="container-fluid pt-3 attendance-page">
     <div class="page-header">
       <div>
-        <h1 class="page-title">Attendance Details</h1>
+        <h1 class="page-title">Attendance</h1>
         <p class="page-subtitle">View the attendance record and employee reference.</p>
       </div>
     </div>
