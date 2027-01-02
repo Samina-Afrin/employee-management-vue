@@ -3,9 +3,6 @@ import AppLayout from './layouts/AppLayout.vue'
 import Dashboard from './views/Dashboard.vue'
 import MyProfile from './views/employee/MyProfile.vue'
 import EditMyProfile from './views/employee/EditMyProfile.vue'
-import EmployeeList from './views/employees/EmployeeList.vue'
-import Department from './views/department/Department.vue'
-import Designation from './views/designation/Designation.vue'
 import AttendanceList from './views/attendance/AttendanceList.vue'
 import AttendanceForm from './views/attendance/AttendanceForm.vue'
 import AttendanceDetails from './views/attendance/AttendanceDetails.vue'
@@ -15,6 +12,12 @@ import LeaveDetails from './views/leave/LeaveDetails.vue'
 import PayrollList from './views/payroll/PayrollList.vue'
 import PayrollDetails from './views/payroll/PayrollDetails.vue'
 import Payslip from './views/payroll/Payslip.vue'
+import LoanList from './views/loan/LoanList.vue'
+import LoanDetails from './views/loan/LoanDetails.vue'
+import LoanCreate from './views/loan/LoanCreate.vue'
+import TrainingList from './views/training/TrainingList.vue'
+import TrainingDetails from './views/training/TrainingDetails.vue'
+import TrainingForm from './views/training/TrainingForm.vue'
 import Login from './views/auth/Login.vue'
 import { useAuthStore } from './stores/auth'
 
@@ -45,21 +48,6 @@ const router = createRouter({
           path: 'my-profile/edit',
           name: 'my-profile-edit',
           component: EditMyProfile
-        },
-        {
-          path: 'employee',
-          name: 'employee-profile',
-          component: EmployeeList
-        },
-        {
-          path: 'department',
-          name: 'department',
-          component: Department
-        },
-        {
-          path: 'designation',
-          name: 'designation',
-          component: Designation
         },
         {
           path: 'attendance',
@@ -110,6 +98,36 @@ const router = createRouter({
           path: 'payroll/:id',
           name: 'payroll-details',
           component: PayrollDetails
+        },
+        {
+          path: 'loan',
+          name: 'loan-list',
+          component: LoanList
+        },
+        {
+          path: 'loan/create',
+          name: 'loan-create',
+          component: LoanCreate
+        },
+        {
+          path: 'loan/:id',
+          name: 'loan-details',
+          component: LoanDetails
+        },
+        {
+          path: 'training',
+          name: 'training-list',
+          component: TrainingList
+        },
+        {
+          path: 'training/:id',
+          name: 'training-details',
+          component: TrainingDetails
+        },
+        {
+          path: 'training/:id/edit',
+          name: 'training-edit',
+          component: TrainingForm
         }
       ]
     }

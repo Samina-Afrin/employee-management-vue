@@ -23,12 +23,6 @@
         </li>
 
         <li>
-          <router-link to="/employee" class="footer-link">
-            Workers
-          </router-link>
-        </li>
-
-        <li>
           <router-link to="/reports" class="footer-link">
             Reports
           </router-link>

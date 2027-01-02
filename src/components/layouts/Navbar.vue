@@ -40,12 +40,6 @@
         >
           <li class="dropdown-header">Quick Actions</li>
           <li>
-            <router-link class="dropdown-item" to="/employee/create">
-              <i class="bi bi-person-plus"></i>
-              Add Employee
-            </router-link>
-          </li>
-          <li>
             <router-link class="dropdown-item" to="/attendance/create">
               <i class="bi bi-calendar-plus"></i>
               Add Attendance
@@ -55,18 +49,6 @@
             <router-link class="dropdown-item" to="/salary/create">
               <i class="bi bi-cash"></i>
               Add Salary
-            </router-link>
-          </li>
-          <li>
-            <router-link class="dropdown-item" to="/department/create">
-              <i class="bi bi-building"></i>
-              Add Department
-            </router-link>
-          </li>
-          <li>
-            <router-link class="dropdown-item" to="/designation/create">
-              <i class="bi bi-person-badge-fill"></i>
-              Add Designation
             </router-link>
           </li>
           <li>

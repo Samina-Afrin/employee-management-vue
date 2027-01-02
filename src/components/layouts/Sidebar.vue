@@ -34,42 +34,9 @@
       </div>
 
       <div class="sidebar-menu-section">
-        <div class="sidebar-menu-title">HR Management</div>
+        <div class="sidebar-menu-title">Employee Management</div>
 
         <ul class="sidebar-menu-list">
-          <li class="sidebar-menu-item">
-            <router-link
-              to="/employee"
-              class="sidebar-menu-link"
-              :class="{ active: isPathActive('/employee') }"
-            >
-              <i class="bi bi-people-fill"></i>
-              <span>Employee</span>
-            </router-link>
-          </li>
-
-          <li class="sidebar-menu-item">
-            <router-link
-              to="/department"
-              class="sidebar-menu-link"
-              :class="{ active: isPathActive('/department') }"
-            >
-              <i class="bi bi-building"></i>
-              <span>Department</span>
-            </router-link>
-          </li>
-
-          <li class="sidebar-menu-item">
-            <router-link
-              to="/designation"
-              class="sidebar-menu-link"
-              :class="{ active: isPathActive('/designation') }"
-            >
-              <i class="bi bi-person-badge-fill"></i>
-              <span>Designation</span>
-            </router-link>
-          </li>
-
           <li class="sidebar-menu-item">
             <router-link
               to="/attendance"
@@ -92,6 +59,7 @@
             </router-link>
           </li>
 
+
           <li class="sidebar-menu-item">
             <router-link
               to="/payroll"
@@ -100,6 +68,26 @@
             >
               <i class="bi bi-cash-stack"></i>
               <span>Payroll</span>
+            </router-link>
+          </li>
+           <li class="sidebar-menu-item">
+            <router-link
+              to="/loan"
+              class="sidebar-menu-link"
+              :class="{ active: isPathActive('/loan') }"
+            >
+              <i class="bi bi-cash-coin"></i>
+              <span>Loan</span>
+            </router-link>
+          </li>
+          <li class="sidebar-menu-item">
+            <router-link
+              to="/training"
+              class="sidebar-menu-link"
+              :class="{ active: isPathActive('/training') }"
+            >
+              <i class="bi bi-mortarboard"></i>
+              <span>Training</span>
             </router-link>
           </li>
 
